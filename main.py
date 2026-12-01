@@ -2,7 +2,7 @@
 """Writes one gym excuse line to /output/entry.txt (deterministic)."""
 import os
 
-LINE = "My left AirPod died, so I'd be deadlifting in mono and my right ear would get jacked."
+LINE = "Skipping the gym today — my left AirPod died, so I'd be deadlifting in mono and my right ear would get jacked."
 
 
 def main() -> None:
